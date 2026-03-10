@@ -293,7 +293,6 @@ module "alb" {
 #           ]
 #           environment = [
 #             { name = "DATABASE_URL", value = "postgresql://dbadmin@${aws_rds_cluster.db_cluster["aurora-postgresql"].endpoint}:5432/vaultwarden" },
-#             { name = "DOMAIN", value = "https://vw.domain.tld" }
 #           ]
 #           mount_points = [
 #             { sourceVolume = "vaultwarden-data", containerPath = "/data", readOnly = false }
