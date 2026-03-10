@@ -14,3 +14,14 @@ data
 
 # Web vault
 web-vault
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+
+# Secrets / local data
+*.pem
+*.sqlite3
+*.wal
+*.shm
